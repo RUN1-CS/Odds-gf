@@ -32,7 +32,7 @@ $weight = $_POST['weight'];
                     <p>In order to get your results, please pay $10.</p>
                 </div>
                 <div class="modal-footer">
-                    <a href="https://patreon.com/RUN1_IT">Donate here!</a>
+                    <a href="https://www.patreon.com/cw/RUN1_CS">Donate here!</a>
                     <button onclick="closeModal()">Close</button>
                 </div>
             </div>
