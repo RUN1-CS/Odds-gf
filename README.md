@@ -8,8 +8,3 @@ This is a calculator that calculates your odds/chances to get a girlfriend.
 5. Click show results
 6. Donate to my patreon or just close the pop up (It's just a joke, it was meant for trolling my classmates)
 7. Here you go, you can also do the test again by clicking reset the test
-
-
-
-To support me, visit my Patreon:
-<a href="https://patreon.com/RUN1_IT"><img src="https://c5.patreon.com/external/favicon/rebrand/pwa-192.png" alt="Patreon" height="16" width="16">Support Me!</a>
